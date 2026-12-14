@@ -2,7 +2,9 @@
 
 > Classifies customer-support tickets, sets priority and SLA, routes them to the right team and drafts a policy-grounded reply for agents to review.
 
-![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) ![Claude](https://img.shields.io/badge/LLM-Claude-orange) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![tests](https://github.com/ibru8171/ai-support-ticket-triage/actions/workflows/tests.yml/badge.svg)](https://github.com/ibru8171/ai-support-ticket-triage/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red) ![Claude](https://img.shields.io/badge/LLM-Claude-orange) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+![🎧 AI Support Ticket Triage screenshot](docs/screenshot.png)
 
 ## The problem it solves
 
